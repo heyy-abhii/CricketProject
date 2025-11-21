@@ -1,0 +1,76 @@
+package com.core;
+
+public class Cricketer {
+    private int pId;
+    private String name;
+    private int age;
+    private String email_id;
+    private String phone;
+    private int rating;
+    private static int counter = 1;
+
+    public Cricketer(String name, int age, String email_id, String phone, int rating) {
+        this.pId = counter++;
+        this.name = name;
+        this.age = age;
+        this.email_id = email_id;
+        this.phone = phone;
+        this.rating = rating;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public int getpId() {
+        return pId;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getEmail_id() {
+        return email_id;
+    }
+
+    public void setEmail_id(String email_id) {
+        this.email_id = email_id;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public int getRating() {
+        return rating;
+    }
+
+    public void setRating(int rating) {
+        this.rating = rating;
+    }
+
+    @Override
+    public String toString() {
+        return "Cricketer{" +
+                "pId=" + pId +
+                ", name='" + name + '\'' +
+                ", age=" + age +
+                ", email_id='" + email_id + '\'' +
+                ", phone='" + phone + '\'' +
+                ", rating=" + rating +
+                '}';
+    }
+}
